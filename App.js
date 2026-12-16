@@ -37,7 +37,6 @@ export default function App() {
     loadNotes();
   }, []);
 
-  // Saves the array to storage and keeps state in sync
   const saveNotes = async (newNotes) => {
     setNotes(newNotes);
     try {
