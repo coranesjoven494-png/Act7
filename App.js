@@ -46,7 +46,6 @@ export default function App() {
     }
   };
 
-  // CREATE and UPDATE
   const handleSave = () => {
     if (text.trim() === '') return;
 
