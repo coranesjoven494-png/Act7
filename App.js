@@ -72,8 +72,7 @@ export default function App() {
     setText('');
     setEditingId(null);
   };
-
-  // DELETE
+  
   const handleDelete = (id) => {
     saveNotes(notes.filter((note) => note.id !== id));
     if (id === editingId) handleCancel();
