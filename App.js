@@ -20,7 +20,6 @@ export default function App() {
   const [editingId, setEditingId] = useState(null);
   const [loading, setLoading] = useState(true);
 
-  // READ: load saved notes when the app first mounts
   useEffect(() => {
     const loadNotes = async () => {
       try {
