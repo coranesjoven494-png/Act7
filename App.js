@@ -1,5 +1,5 @@
 // Activity 7: Persistent Notes App (AsyncStorage)
-// Coranes, Joven | BSIT 3A
+// Coranes, Joven V. | BSIT 3A
 
 import React, { useState, useEffect } from 'react';
 import {
